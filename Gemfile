@@ -1,3 +1,3 @@
 source("https://rubygems.org") {
-  gem 'faraday', '~> 1.0'
+  gem 'faraday', '~> 2.14'
 }
